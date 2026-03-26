@@ -1,0 +1,276 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f36e685ca989c4d06b0e9d769c813ef5, type: 3}
+  m_Name: Level_2
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 11400000, guid: 907863507c41b4de286bde8b45b5394c, type: 2}
+    - {fileID: 11400000, guid: 4972d273a1e0f4f2ea969d23705e3f03, type: 2}
+    - {fileID: 11400000, guid: 50ebc57f1781b4090b8d4595f97fb253, type: 2}
+    - {fileID: 11400000, guid: b8bb996eadba74954811633d14e2f6f9, type: 2}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: labeledMatrix
+      Entry: 7
+      Data: 0|GameData.LevelData+LevelCellData[,], Assembly-CSharp
+    - Name: 
+      Entry: 12
+      Data: 25
+    - Name: ranks
+      Entry: 1
+      Data: 5|5
+    - Name: 
+      Entry: 7
+      Data: 1|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 2|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 3|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 4|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 5|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 6|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 7|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 8|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 9|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 10|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 11|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 12|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 13|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 14|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 15|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 16|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 17|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 18|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 19|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 20|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 21|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 22|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 23|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 24|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 25|GameData.LevelData+LevelCellData, Assembly-CSharp
+    - Name: orb
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  selectedOrb: {fileID: 11400000, guid: b8bb996eadba74954811633d14e2f6f9, type: 2}
+  isEraseMode: 0
+  width: 5
+  height: 5
+  ropes:
+  - ropeData: {fileID: 11400000, guid: 1007e5b01c9b245ad981ef5baa63bd84, type: 2}
+    requiredOrbId: 5
+  - ropeData: {fileID: 11400000, guid: 1a8451983de874f00a5e9cb74a93c041, type: 2}
+    requiredOrbId: 6
